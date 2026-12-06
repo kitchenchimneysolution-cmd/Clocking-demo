@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloaking Demo Lab</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      padding: 25px;
+      text-align: center;
+    }
+    .panel {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      max-width: 500px;
+      margin: 25px auto;
+    }
+    button {
+      padding: 13px 18px;
+      margin: 5px;
+      border: 0;
+      border-radius: 8px;
+      background: #174ea6;
+      color: white;
+      font-size: 15px;
+    }
+    #result {
+      margin-top: 25px;
+      padding: 20px;
+      background: #e8f0fe;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Cloaking Demo Lab</h1>
+  <p>Safe educational simulation</p>
+
+  <div class="panel">
+    <h2>Select a test</h2>
+
+    <button onclick="showPage('visitor')">
+      Normal Visitor
+    </button>
+
+    <button onclick="showPage('crawler')">
+      Simulated Crawler
+    </button>
+
+    <div id="result">
+      <h2>Waiting for test...</h2>
+      <p>Select a button above.</p>
+    </div>
+  </div>
+
+  <script>
+    function showPage(type) {
+      const result = document.getElementById("result");
+
+      if (type === "visitor") {
+        result.innerHTML = `
+          <h2>Chimney Service</h2>
+          <p>Visitor Demo Page</p>
+        `;
+      } else {
+        result.innerHTML = `
+          <h2>Gas Stove Service</h2>
+          <p>Simulated Crawler Demo Page</p>
+        `;
+      }
+    }
+  </script>
+
+</body>
+</html>
