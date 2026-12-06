@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo Test Report</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  padding: 20px;
+}
+main {
+  max-width: 650px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+}
+h1 { color: #174ea6; }
+.result {
+  padding: 15px;
+  background: #e8f0fe;
+  margin: 12px 0;
+  border-radius: 8px;
+}
+button {
+  padding: 12px 18px;
+  background: #174ea6;
+  color: white;
+  border: 0;
+  border-radius: 7px;
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Website Test Report</h1>
+<p>Educational page comparison report.</p>
+
+<div class="result">
+<strong>Visitor Page</strong>
+<p id="visitor">Not checked</p>
+</div>
+
+<div class="result">
+<strong>Crawler Simulation Page</strong>
+<p id="crawler">Not checked</p>
+</div>
+
+<button onclick="checkPages()">Check Both Pages</button>
+
+<script>
+async function checkPages() {
+  const pages = [
+    {id: "visitor", file: "index.html"},
+    {id: "crawler", file: "crawler-demo.html"}
+  ];
+
+  for (const page of pages) {
+    try {
+      const response = await fetch(page.file);
+      const html = await response.text();
+      const doc = new DOMParser().parseFromString(html, "text/html");
+
+      document.getElementById(page.id).textContent =
+        response.ok ? "Loaded: " + doc.title : "Page not found";
+    } catch (error) {
+      document.getElementById(page.id).textContent =
+        "Unable to load page";
+    }
+  }
+}
+</script>
+</main>
+</body>
+</html>
