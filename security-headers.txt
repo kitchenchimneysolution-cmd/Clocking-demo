@@ -1,0 +1,19 @@
+
+SECURITY HEADERS - EDUCATIONAL REFERENCE
+
+1. X-Content-Type-Options: nosniff
+
+2. Referrer-Policy: strict-origin-when-cross-origin
+
+3. X-Frame-Options: SAMEORIGIN
+
+4. Content-Security-Policy:
+   default-src 'self'
+
+PURPOSE:
+These headers help protect websites
+against common browser-based risks.
+
+NOTE:
+This file is documentation only.
+It does not activate HTTP security headers.
