@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request Inspector - Demo Lab</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  padding: 20px;
+}
+main {
+  max-width: 650px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #e8f0fe;
+  padding: 15px;
+  border-radius: 8px;
+}
+button {
+  padding: 12px 20px;
+  background: #174ea6;
+  color: white;
+  border: 0;
+  border-radius: 7px;
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Request Inspector</h1>
+<p>Educational browser information test.</p>
+
+<h3>Browser User-Agent</h3>
+<pre id="agent">Not checked</pre>
+
+<h3>Platform</h3>
+<pre id="platform">Not checked</pre>
+
+<button onclick="inspect()">Inspect Browser</button>
+
+<script>
+function inspect() {
+  document.getElementById("agent").textContent =
+    navigator.userAgent;
+
+  document.getElementById("platform").textContent =
+    navigator.platform;
+}
+</script>
+</main>
+</body>
+</html>
