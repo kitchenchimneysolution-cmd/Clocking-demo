@@ -2,79 +2,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cloaking Demo Lab</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: #f1f5f9;
-      padding: 25px;
-      text-align: center;
-    }
-    .panel {
-      background: white;
-      padding: 25px;
-      border-radius: 12px;
-      max-width: 500px;
-      margin: 25px auto;
-    }
-    button {
-      padding: 13px 18px;
-      margin: 5px;
-      border: 0;
-      border-radius: 8px;
-      background: #174ea6;
-      color: white;
-      font-size: 15px;
-    }
-    #result {
-      margin-top: 25px;
-      padding: 20px;
-      background: #e8f0fe;
-      border-radius: 10px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chimney Service - Visitor Demo</title>
+<style>
+body{font-family:Arial;background:#f4f6f9;margin:0;color:#222}
+header{background:#172554;color:white;padding:25px;text-align:center}
+main{max-width:700px;margin:30px auto;background:white;padding:25px;border-radius:12px}
+h1{color:#174ea6}
+button{padding:12px 20px;background:#174ea6;color:white;border:0;border-radius:7px}
+</style>
 </head>
 <body>
-
-  <h1>Cloaking Demo Lab</h1>
-  <p>Safe educational simulation</p>
-
-  <div class="panel">
-    <h2>Select a test</h2>
-
-    <button onclick="showPage('visitor')">
-      Normal Visitor
-    </button>
-
-    <button onclick="showPage('crawler')">
-      Simulated Crawler
-    </button>
-
-    <div id="result">
-      <h2>Waiting for test...</h2>
-      <p>Select a button above.</p>
-    </div>
-  </div>
-
-  <script>
-    function showPage(type) {
-      const result = document.getElementById("result");
-
-      if (type === "visitor") {
-        result.innerHTML = `
-          <h2>Chimney Service</h2>
-          <p>Visitor Demo Page</p>
-        `;
-      } else {
-        result.innerHTML = `
-          <h2>Gas Stove Service</h2>
-          <p>Simulated Crawler Demo Page</p>
-        `;
-      }
-    }
-  </script>
-
+<header>
+<h2>Visitor Demo Website</h2>
+</header>
+<main>
+<h1>Kitchen Chimney Cleaning & Repair</h1>
+<p>This is the normal visitor demonstration page.</p>
+<h3>Our Services</h3>
+<ul>
+<li>Chimney Deep Cleaning</li>
+<li>Chimney Repair</li>
+<li>Chimney Installation</li>
+</ul>
+<p><strong>Page type:</strong> Visitor demonstration</p>
+</main>
 </body>
 </html>
